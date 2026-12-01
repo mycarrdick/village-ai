@@ -109,7 +109,7 @@
   "merchant": "tnex_vay",
   "approval": "unregistered",
   "status": 1,
-  "url": "https://xomi.xfuture.vn/form/37m668267x91m777x62o2r69"
+  "url": "https://vaytinchap.caiapp.online/"
  },
  {
   "id": "7075230546192426380",
@@ -616,14 +616,6 @@
   "url": "https://www.nuvigrowheight.com.vn/dat"
  },
  {
-  "id": "6827321992129624253",
-  "name": "Chứng khoán Maybank_LDP",
-  "merchant": "maybank_ldp",
-  "approval": "unregistered",
-  "status": 1,
-  "url": "https://motaikhoanchungkhoan.caiapp.online"
- },
- {
   "id": "6825311236550935187",
   "name": "Ding Tea",
   "merchant": "dingtea",
@@ -683,7 +675,7 @@
   "id": "6800497735607325103",
   "name": "SHOPDUNK WEB",
   "merchant": "shopdunk_web",
-  "approval": "unregistered",
+  "approval": "successful",
   "status": 1,
   "url": "https://shopdunk.com/"
  },
@@ -883,7 +875,7 @@
   "id": "6614278186208373230",
   "name": "Bluestone CPS - Website",
   "merchant": "bluestone_2024",
-  "approval": "unregistered",
+  "approval": "successful",
   "status": 1,
   "url": "https://www.bluestone.com.vn/"
  },
@@ -923,7 +915,7 @@
   "id": "6587647715581760479",
   "name": "AEON ESHOP",
   "merchant": "aeonmall_eshop",
-  "approval": "unregistered",
+  "approval": "successful",
   "status": 1,
   "url": "https://get.aeoneshop.com/a/key_live_lrlebZSYRPSLXyLVWDZbbkmnztf442o2"
  },
@@ -1099,7 +1091,7 @@
   "id": "6476681531370088246",
   "name": "ELMICH",
   "merchant": "elmich_sapo",
-  "approval": "unregistered",
+  "approval": "successful",
   "status": 1,
   "url": "https://shop.elmich.vn/"
  },
@@ -1229,7 +1221,7 @@
   "merchant": "cellphones_cps",
   "approval": "successful",
   "status": 1,
-  "url": "https://cellphones.com.vn/black-friday"
+  "url": "https://cellphones.com.vn/danh-sach-khuyen-mai"
  },
  {
   "id": "6222994945811367082",
