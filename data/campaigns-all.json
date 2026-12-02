@@ -112,6 +112,22 @@
   "url": "https://vaytinchap.caiapp.online/"
  },
  {
+  "id": "7081705692918531304",
+  "name": "VPBank Android",
+  "merchant": "vpbank_android",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://play.google.com/store/apps/details?id=com.vnpay.vpbankonline"
+ },
+ {
+  "id": "7081705692746127710",
+  "name": "VPBank IOS",
+  "merchant": "vpbank_ios",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://apps.apple.com/vn/app/vpbank-neo/id1209349510"
+ },
+ {
   "id": "7075230546192426380",
   "name": "NCB Thẻ tín dụng (Luồng mở thường & AND)",
   "merchant": "ncb_credit_android",
@@ -177,7 +193,7 @@
  },
  {
   "id": "7049833177144406302",
-  "name": "Homefarm - Affiliate",
+  "name": "Homefarm - CPS Zalo",
   "merchant": "homefarm",
   "approval": "unregistered",
   "status": 1,
