@@ -920,14 +920,6 @@
   "url": "https://eats.deliany.co/ac/zumwhere"
  },
  {
-  "id": "6587647715581760479",
-  "name": "AEON ESHOP",
-  "merchant": "aeonmall_eshop",
-  "approval": "successful",
-  "status": 1,
-  "url": "https://get.aeoneshop.com/a/key_live_lrlebZSYRPSLXyLVWDZbbkmnztf442o2"
- },
- {
   "id": "6586832341367096506",
   "name": "Lotte Finance",
   "merchant": "lotte_finance",
