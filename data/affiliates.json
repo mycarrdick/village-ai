@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T11:26:42.739Z",
+  "updated": "2026-12-09T12:08:19.185Z",
   "source": "accesstrade",
   "stats": {
-    "total": 209,
+    "total": 210,
     "approval": {
-      "unregistered": 185,
+      "unregistered": 186,
       "successful": 24
     },
     "status": {
-      "1": 209
+      "1": 210
     },
     "approvedNames": [
       "[ShopeePay] Shopee Pay CPR Shoppe (status 1)",
@@ -48,13 +48,22 @@
       "link": "https://shorten.asia/jr1KpkCQ"
     },
     {
-      "name": "iShinhan Vay Android",
-      "merchant": "ishinhan_android",
+      "name": "VNSHOP Website",
+      "merchant": "vnshop_prod",
+      "category": "59 / 20",
+      "commission": "Ngành hàng Tỷ lệ phí dịch vụ Mức phí dịch vụ tối đa cho 1 sản phẩm Sức khỏe và Làm đẹp 4,9% - Điện lạnh và Điện gia dụng 4,2% - Bách hóa online 4,2% - Điện tử và Công nghệ 3,5% 700,000 Mẹ ",
+      "about": "VNSHOP AFFILIATE – CAMP MỚI, CƠ HỘI TĂNG THU NHẬP CHO PUBLISHER! VNSHOP là nền tảng mua sắm trực tuyến với đa dạng sản phẩm, mang đến nhiều lựa chọn hấp dẫn cho người dùng. Với thương hiệu uy tín, nhu",
+      "rules": "- Không cấm SEM Brandname - Quy định cho Publisher: Tại đây",
+      "link": "https://shorten.asia/kEfytscY"
+    },
+    {
+      "name": "iShinhan Vay IOS",
+      "merchant": "ishinhan_ios",
       "category": "60 / 81",
-      "commission": "Sản phẩm Số tiền giải ngân Hoa hồng từng mốc iShinhan - Express Loan \"Vay tài tốc\" dưới 2 tỷ 2.5 % iShinhan – PL Salaries \"vay lương\" dưới 2 tỷ 2.8%",
+      "commission": "Sản phẩm Số tiền giải ngân Hoa hồng từng mốc iShinhan - Express Loan \"Vay tài tốc\" dưới 2 tỷ 2.5 % 2 - 5 tỷ 2.7% Trên 5 tỷ 3.0% iShinhan – PL Salaries \"vay lương\" dưới 2 tỷ 2.8% 2 - 5 tỷ 3.0% 5 - 7 tỷ",
       "about": "Shinhan Finance chính thức giới thiệu sản phẩm vay hoàn toàn mới mang tên “Tài Tốc” – giải pháp tài chính tốc độ dành cho mọi người. Đây là gói vay tiêu dùng online 100% , cho phép khách hàng đăng ký,",
       "rules": "",
-      "link": "https://shorten.asia/tVURkuv6"
+      "link": "https://shorten.asia/RFzrp2p9"
     },
     {
       "name": "AppMax_Thẻ+Vay",
@@ -66,13 +75,13 @@
       "link": "https://shorten.asia/knurWyeP"
     },
     {
-      "name": "GALAXY APP",
-      "merchant": "galaxy_app",
-      "category": "65 / 37",
-      "commission": "Chính sách hoa hồng: chưa bao gồm VAT Lưu ý: Hệ thống tạm tính hoa hồng theo gói thấp nhất, gói và mức hoa hồng chính xác sẽ được cập nhật sau khi đối soát",
-      "about": "Galaxy Play là một ứng dụng xem phim trực tuyến (VOD – Video On Demand) có bản quyền tại Việt Nam. Ứng dụng được phát triển bởi Công ty Cổ phần Galaxy Play, thành viên của Tập đoàn Giải trí &amp; Giáo",
-      "rules": "- Quy định cho Publisher: tại đây",
-      "link": "https://shorten.asia/CCGEkVfR"
+      "name": "SHOPDUNK WEB",
+      "merchant": "shopdunk_web",
+      "category": "59 / 21",
+      "commission": "STT Tên danh mục ID Full SEO URL (https) Chính sách hoa hồng (chưa VAT) 1 Apple Care 18 https://shopdunk.com/apple-care 0.7% 2 Thu Cũ Đổi Mới 39 https://shopdunk.com/thu-cu-doi-moi 0.7% 3 Sim Số 174 h",
+      "about": "ShopDunk là đơn vị số 1 tạo nên những trải nghiệm tuyệt vời cho quá trình mua sắm sản phẩm công nghệ tại Việt Nam. Chúng tôi là đối tác ủy quyền tin cậy của các hãng công nghệ uy tín hàng đầu trên thế",
+      "rules": "- KHÔNG CẤM SEM BRANDNAME - Quy định cho Publisher: T ại đây",
+      "link": "https://shorten.asia/q2k1GR37"
     },
     {
       "name": "GSM - TUYỂN TÀI XẾ XE MÁY",
@@ -84,13 +93,13 @@
       "link": "https://shorten.asia/uyjTw43d"
     },
     {
-      "name": "TIKTOK SHOP CPS",
-      "merchant": "tiktok_cps",
-      "category": "59 / 59",
-      "commission": "Lưu ý: Hoa hồng hiển thị trên hệ thống khi dán link hoặc tại trang product-feed đã bao gồm VAT, khi đối soát số thực tế sẽ là số trước thuế VAT Từ tháng 01/2026 , đã áp dụng mức hoa hồng chưa VAT Hoa ",
-      "about": "TikTok Shop là nền tảng thương mại điện tử tích hợp ngay trên ứng dụng TikTok, cho phép người bán giới thiệu và bán sản phẩm trực tiếp thông qua video ngắn, livestream và cưa hàng. Với lợi thế kết hợp",
-      "rules": "Chiến dịch cấm SEM Brand name Quy định cho Publisher: tại đây C ẬP NHẬT CHÍNH SÁCH NGHIÊM CẤM GIAN LẬN Update: 01/07/2026 Chính sách Chống Gian lận này nhằm đảm bảo một hệ sinh thái công bằng, minh bạ",
-      "link": "https://shorten.asia/PntSDe8w"
+      "name": "ZALO ADS LANDINGPAGE",
+      "merchant": "zaloads_lpd",
+      "category": "35 / 36",
+      "commission": "Đối với luồng CPR: Hoa hồng CPR theo tỉ lệ chuyển đổi từ Lead -&gt; nạp tiền thành công Chính sách giá (chưa VAT) 0 - 20% 7,000 20 - 40% 10,000 &gt; 40% 15,000 Đối với luồng CPA: Hoa hồng trên số tiền",
+      "about": "Đừng bỏ lỡ kênh marketing hiệu quả nhất để đưa sản phẩm/dịch vụ của bạn đến gần 76 triệu người dùng Zalo. Tiếp cận đích đến: Nhắm mục tiêu chính xác theo sở thích, hành vi. Tăng trưởng doanh thu: Biến",
+      "rules": "- Publisher không được chạy quảng cáo từ khoá thương hiệu trên Google, Cốc Cốc, danh sách từ khoá cấm chạy tại đây - Quy định cho Publisher: tại đây",
+      "link": "https://shorten.asia/zDUEhyRQ"
     },
     {
       "name": "Bluestone CPS - Website",
@@ -102,13 +111,13 @@
       "link": "https://shorten.asia/ax572bwV"
     },
     {
-      "name": "VPBank - kinh doanh nhỏ",
-      "merchant": "vpbank_merchant",
+      "name": "VPBank - tài khoản cá nhân",
+      "merchant": "vpbank_user",
       "category": "35 / 36",
-      "commission": "Hoa hồng tháng 4 Điều kiện \bPub com Từ 01 - 20 đơn 135,000 Từ 20 - 50 đơn 140,000 Từ 50 đơn trở lên 145,000",
-      "about": "VPBank NEO là sản phẩm ngân hàng điện tử của VPBank giúp khách hàng giao dịch đơn giản, tiện lợi chỉ với một cú click “Đăng nhập Internet Banking” và một mật khẩu bảo mật an toàn Từ ngày 7.11.2024, kh",
+      "commission": "Hoa hồng tháng 7 Hoa hồng 45k khi thực hiện đồng thời action Ngày 1: ekyc + nhập mã + psgd chuyển khoản khác CIF 10k Ngày 2: psgd chuyển khoản khác CIF 10k Hoa hồng 55k khi thực hiện đồng thời action ",
+      "about": "VPBank NEO là sản phẩm ngân hàng điện tử của VPBank giúp khách hàng giao dịch đơn giản, tiện lợi chỉ với một cú click “Đăng nhập Internet Banking” và một mật khẩu bảo mật an toàn. Hướng dẫn đăng ký tà",
       "rules": "- Không cấm SEM brandname - Quy định cho Publisher: TẠI ĐÂY.",
-      "link": "https://shorten.asia/4tAerpmP"
+      "link": "https://shorten.asia/mDxpEuJ6"
     },
     {
       "name": "ELMICH",
@@ -129,13 +138,13 @@
       "link": "https://shorten.asia/WExFkQWK"
     },
     {
-      "name": "ACCESSTRADE Referral - Giới thiệu bạn mới đăng ký ACCESSTRADE",
-      "merchant": "oneat_referral_firebase",
-      "category": "29 / 29",
-      "commission": "Thu nhập của bạn đến từ 3 TẦNG CỘNG LẠI: Tầng A: Nhận từ 5.000đ - 8.000đ trên mỗi lượt giới thiệu đăng ký thành công. Tầng B: Nhận thêm 25.000đ trên mỗi Publisher mới có đơn được duyệt đầu tiên. Tầng ",
-      "about": "Chiến dịch “ ACCESSTRADE Referral ” là Chiến dịch Publisher giới thiệu bạn mới đăng ký ACCESSTRADE và trải nghiệm công việc Affiliate Marketing. Đây là chiến dịch đặc biệt nơi Publisher giới thiệu bạn",
-      "rules": "- Quy định cho Publisher: tại đây A/ Các trường hợp được khuyến khích chạy: Tạo nội dung hữu ích hướng dẫn người đọc làm Affiliate, Kiếm tiền online trên website, Blog… xây dựng chiến lược SEO lâu dài",
-      "link": "https://shorten.asia/5hPH4xZU"
+      "name": "MB Bank - LINK GIỚI THIỆU",
+      "merchant": "mbbank_cpa_android",
+      "category": "35 / 36",
+      "commission": "HOA HỒNG CHIẾN DỊCH: 70K/CPR Nếu bạn có thể chạy số lượng lớn vui lòng liên hệ AM để có mức hoa hồng hấp dẫn hơn nhé! Lưu ý: Chiến dịch này yêu cầu user đăng nhập app tối thiểu 3 lần để tránh bị nghi ",
+      "about": "Ngân hàng Quân đội - viết tắt là MB, là ngân hàng thương mại cổ phần của Việt Nam, một doanh nghiệp trực thuộc Bộ Quốc phòng. Ngày 14/02/2020 MB ra mắt phiên bản App mới đi kèm vô vàn khuyến mãi dành ",
+      "rules": "- Chiến dịch không cấm SEM Brandname",
+      "link": "https://shorten.asia/WC72a1FJ"
     },
     {
       "name": "TIKI (CPS)",

@@ -1,7 +1,7 @@
 [
  {
   "id": "7122320825424144404",
-  "name": "Bảo Hiểm Nhân Thọ",
+  "name": "[Test] Bảo Hiểm Nhân Thọ",
   "merchant": "aia_aff",
   "approval": "unregistered",
   "status": 1,
@@ -614,6 +614,14 @@
   "approval": "unregistered",
   "status": 1,
   "url": "https://www.sunphuquocairways.com/vn/vi"
+ },
+ {
+  "id": "6857234091159003488",
+  "name": "BIDV Ngọc Khánh",
+  "merchant": "bidv_ngockhanh",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://bi.caiapp.online"
  },
  {
   "id": "6853569940830038258",
