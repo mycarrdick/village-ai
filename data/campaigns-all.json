@@ -8,14 +8,6 @@
   "url": "https://www.aia.com.vn/vi/san-pham/tat-ca-san-pham.html"
  },
  {
-  "id": "7119587834347357135",
-  "name": "Vigo Onboard Seller",
-  "merchant": "vigo_ob",
-  "approval": "unregistered",
-  "status": 1,
-  "url": "https://vigo.vn/"
- },
- {
   "id": "7109289958028422782",
   "name": "Best Price - 3839",
   "merchant": "bestprice_2026",
@@ -1187,7 +1179,7 @@
   "id": "6345454361061452947",
   "name": "FPT Shop",
   "merchant": "fpt_shop",
-  "approval": "unregistered",
+  "approval": "successful",
   "status": 1,
   "url": "https://fptshop.com.vn/"
  },
