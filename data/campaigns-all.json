@@ -16,6 +16,14 @@
   "url": "https://www.aia.com.vn/vi/san-pham/tat-ca-san-pham.html"
  },
  {
+  "id": "7116666060019979187",
+  "name": "Travel Easy - CPS Website",
+  "merchant": "traveleasy",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://traveleasy.vn/vi/ve-may-bay"
+ },
+ {
   "id": "7109289958028422782",
   "name": "Best Price - 3839",
   "merchant": "bestprice_2026",
@@ -557,7 +565,7 @@
   "merchant": "xanhsm_car",
   "approval": "unregistered",
   "status": 1,
-  "url": "https://tuyentaixe.xanhsm.com/tuyendungtaxi"
+  "url": "https://tuyentaixe.greensm.com/dang-ky-tai-xe"
  },
  {
   "id": "6882092886199230592",
@@ -725,7 +733,7 @@
   "merchant": "xanhsmbike",
   "approval": "successful",
   "status": 1,
-  "url": "https://tuyentaixe.greensm.com/dang-ky-tai-xe-green-sm-bike"
+  "url": "https://tuyentaixe.greensm.com/dang-ky-tai-xe"
  },
  {
   "id": "6755566670757287699",
