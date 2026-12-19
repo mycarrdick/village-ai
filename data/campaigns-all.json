@@ -912,6 +912,14 @@
   "url": "https://vexere.page.link"
  },
  {
+  "id": "6602158331649853925",
+  "name": "TUBORG Shopee PUB",
+  "merchant": "tuborg_shopee",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://shopee.vn/carlsbergpremiumstore"
+ },
+ {
   "id": "6602070245266209267",
   "name": "Ecosystem - Commission notfound",
   "merchant": "eco_comm",
