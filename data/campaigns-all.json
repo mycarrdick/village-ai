@@ -24,6 +24,14 @@
   "url": "https://traveleasy.vn/vi/ve-may-bay"
  },
  {
+  "id": "7115085664691323182",
+  "name": "Con Cưng App",
+  "merchant": "concung_af",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://concung.onelink.me/T3pn"
+ },
+ {
   "id": "7109289958028422782",
   "name": "Best Price - 3839",
   "merchant": "bestprice_2026",
@@ -870,14 +878,6 @@
   "approval": "successful",
   "status": 1,
   "url": "https://www.tiktok.com/"
- },
- {
-  "id": "6647570055661092187",
-  "name": "Bảo hiểm Hùng Vương",
-  "merchant": "baohiemhungvuong",
-  "approval": "unregistered",
-  "status": 1,
-  "url": "https://online.bhv.com.vn/sharedlink?ref=f402d406-47cf-4228-8c29-9b40355a310c"
  },
  {
   "id": "6614454346312590528",
