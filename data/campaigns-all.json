@@ -336,14 +336,6 @@
   "url": "https://hq1.appsflyer.com/apps/myapps"
  },
  {
-  "id": "6998582973587010773",
-  "name": "VNPT Vé máy bay",
-  "merchant": "vnpt_vemaybay",
-  "approval": "unregistered",
-  "status": 1,
-  "url": "https://vemaybay.vnptmoney.vn/v2/?SPFid=AT"
- },
- {
   "id": "6998509991320954476",
   "name": "Skinlosophy Shopee PUB",
   "merchant": "skinlosophy_shopee",
@@ -1651,7 +1643,7 @@
   "id": "4751584435713464237",
   "name": "Shopee Việt Nam Smartlink cho tất cả thiết bị",
   "merchant": "shopee",
-  "approval": "unregistered",
+  "approval": "successful",
   "status": 1,
   "url": "https://shopee.vn/"
  },
