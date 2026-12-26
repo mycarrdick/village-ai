@@ -1,19 +1,19 @@
 [
  {
+  "id": "7132450054647878399",
+  "name": "AirWallex Web Affiliate CPA",
+  "merchant": "airwallex_cpa",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://www.airwallex.com/vn"
+ },
+ {
   "id": "7125217440742874310",
   "name": "GITIHO_GÓI HỘI VIÊN 12 THÁNG",
   "merchant": "gitiho",
   "approval": "unregistered",
   "status": 1,
   "url": "https://business.gitiho.com/hoivien12thang"
- },
- {
-  "id": "7122320825424144404",
-  "name": "[Test] Bảo Hiểm Nhân Thọ",
-  "merchant": "aia_aff",
-  "approval": "unregistered",
-  "status": 1,
-  "url": "https://www.aia.com.vn/vi/san-pham/tat-ca-san-pham.html"
  },
  {
   "id": "7116666060019979187",
