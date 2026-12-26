@@ -1,5 +1,5 @@
 // Báo cáo một lần cho sogia: đơn Accesstrade 90 ngày gần nhất và điều kiện 3 chiến dịch.
-// Kết quả ghi vào thư mục OUT (repo private mini-prj), log chỉ in số dòng, không in số tiền.
+// Kết quả ghi vào thư mục OUT rồi được mã hóa trước khi đẩy lên, log chỉ in số dòng, không in số tiền.
 import { mkdirSync, writeFileSync } from "node:fs";
 const KEY = process.env.ACCESSTRADE_KEY;
 const OUT = process.env.OUT || "out";

@@ -1,35 +1,34 @@
-# Chạy một lần (nhánh tạm, không gộp vào main): lấy đơn Accesstrade cho sogia, ghi vào nhánh
-# claude/project-thread-1mthml của repo private mini-prj. Log công khai chỉ in số dòng.
+# Chạy một lần (nhánh tạm, không gộp vào main): lấy đơn Accesstrade cho sogia, mã hóa rồi đẩy lên
+# nhánh tạm này. Log công khai chỉ in số dòng.
 name: Báo cáo đơn sogia (một lần)
 on:
   push:
     branches: [claude/project-thread-1mthml]
     paths: [".github/workflows/sogia-report.yml", "scripts/sogia-report.mjs"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   report:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with:
-          repository: mycarrdick/mini-prj
-          token: ${{ secrets.SOGIA_TOKEN }}
-          path: sogia
-          ref: claude/project-thread-1mthml
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - env:
           ACCESSTRADE_KEY: ${{ secrets.ACCESSTRADE_KEY }}
-          OUT: sogia/docs/bao-cao-don
+          OUT: out
         run: node scripts/sogia-report.mjs
-      - working-directory: sogia
-        run: |
+      # Repo public: chỉ đẩy bản đã mã hóa bằng khóa công khai (khóa bí mật không nằm trên GitHub)
+      - run: |
+          tar czf r.tgz out
+          openssl rand -hex 32 > k.bin
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in r.tgz -out report.enc -pass file:k.bin
+          openssl pkeyutl -encrypt -pubin -inkey scripts/sogia-report.pub.pem -in k.bin -out report.key.enc
+          rm -rf out r.tgz k.bin
           git config user.name "report-bot"
           git config user.email "report-bot@users.noreply.github.com"
-          git add docs/bao-cao-don
-          git commit -qm "Báo cáo đơn Accesstrade 90 ngày (tạm, không gộp)" || exit 0
+          git add report.enc report.key.enc
+          git commit -qm "Báo cáo đã mã hóa"
           git push -q origin HEAD:claude/project-thread-1mthml
