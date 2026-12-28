@@ -696,14 +696,6 @@
   "url": "https://shopdunk.com/"
  },
  {
-  "id": "6784240612814193572",
-  "name": "GALAXY APP",
-  "merchant": "galaxy_app",
-  "approval": "successful",
-  "status": 1,
-  "url": "https://abr.ge/@galaxyplay/accesstradevn?ad_group={ad_group}&ad_group_id={ad_group_id}&campaign={campaign}&campaign_id={campaign_id}&click_id={clickid}&gaid_raw={gaid}&ifa_raw={idfa}&ip={ip}&routing_short_id=vp77ag&sub_id={sub_id}&sub_id_1={sub_1}&sub_id_2={sub_2}&sub_id_3={sub_3}&term={term}&tracking_template_id=d283eab1183ff34d2279204882e3d029&ad_type=click"
- },
- {
   "id": "6775153232642032998",
   "name": "Shondo Website",
   "merchant": "shondo_web",
