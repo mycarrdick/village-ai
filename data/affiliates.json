@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-28T07:34:17.859Z",
+  "updated": "2026-12-29T07:47:47.994Z",
   "source": "accesstrade",
   "stats": {
-    "total": 210,
+    "total": 213,
     "approval": {
-      "unregistered": 184,
+      "unregistered": 187,
       "successful": 26
     },
     "status": {
-      "1": 210
+      "1": 213
     },
     "approvedNames": [
       "[ShopeePay] Shopee Pay CPR Shoppe (status 1)",
@@ -50,22 +50,31 @@
       "link": "https://shorten.asia/jr1KpkCQ"
     },
     {
-      "name": "iShinhan Vay IOS",
-      "merchant": "ishinhan_ios",
+      "name": "iShinhan Vay Android",
+      "merchant": "ishinhan_android",
       "category": "60 / 81",
-      "commission": "Sản phẩm Số tiền giải ngân Hoa hồng từng mốc iShinhan - Express Loan \"Vay tài tốc\" dưới 2 tỷ 2.5 % 2 - 5 tỷ 2.7% Trên 5 tỷ 3.0% iShinhan – PL Salaries \"vay lương\" dưới 2 tỷ 2.8% 2 - 5 tỷ 3.0% 5 - 7 tỷ",
+      "commission": "Sản phẩm Số tiền giải ngân Hoa hồng từng mốc iShinhan - Express Loan \"Vay tài tốc\" dưới 2 tỷ 2.5 % iShinhan – PL Salaries \"vay lương\" dưới 2 tỷ 2.8%",
       "about": "Shinhan Finance chính thức giới thiệu sản phẩm vay hoàn toàn mới mang tên “Tài Tốc” – giải pháp tài chính tốc độ dành cho mọi người. Đây là gói vay tiêu dùng online 100% , cho phép khách hàng đăng ký,",
       "rules": "",
-      "link": "https://shorten.asia/RFzrp2p9"
+      "link": "https://shorten.asia/tVURkuv6"
     },
     {
-      "name": "VPBank - Vay Tín chấp",
-      "merchant": "vpbank3t_vaytinchap",
-      "category": "60 / 80",
-      "commission": "Hoa hồng pub nhận = Tổng số giải ngân trong tháng x 2.6% (Từ 1/11 đến 31/12) Nếu tổng số tiền giải ngân trong tháng trên 3 tỷ =&gt; thưởng thêm cho pub 1.000.000 VND *Liên hệ AM để được giải đáp thắc ",
-      "about": "VPBank, hay Ngân hàng TMCP Việt Nam Thịnh Vượng, là một trong những ngân hàng thương mại cổ phần tại Việt Nam. Được thành lập vào năm 1993, VPBank cung cấp đa dạng các dịch vụ tài chính ngân hàng, bao",
-      "rules": "- Không cấm SEM brandname - Quy định cho Publisher: tại đây",
-      "link": "https://shorten.asia/A7XwzxYG"
+      "name": "Shopee Food Tài xế",
+      "merchant": "shopeefood_taixe",
+      "category": "64 / 87",
+      "commission": "Chính sách cũ: 250,000/CPQL (áp dụng đến hết tháng 11.2026) Từ tháng 12/2026, chiến dịch ShopeeFood Tài xế chính thức nâng mức hoa hồng từ 250.000đ lên 275.000đ/tài xế .",
+      "about": "ShopeeFood là ứng dụng giao đồ ăn trực tuyến hàng đầu thuộc hệ sinh thái Shopee, sở hữu lượng người dùng khổng lồ cùng nguồn đơn hàng dồi dào, liên tục mỗi ngày. Nhằm đáp ứng nhu cầu thị trường ngày c",
+      "rules": "Hướng dẫn cho PUB: TẠI ĐÂY Nghiêm cấm vi phạm SEM brandname Nghiêm cấm spam data người dùng, spam lead rác:",
+      "link": "https://shorten.asia/N3a6X3En"
+    },
+    {
+      "name": "AppMax_Thẻ+Vay",
+      "merchant": "vibmax_refcode",
+      "category": "60",
+      "commission": "SẢN PHẨM 1: MAX CARD Khách hàng được cấp hạn mức tín dụng thành công trên 1 triệu (CPA1): 455.000 VNĐ SẢN PHẨM 2: VAY TÍN CHẤP Khách hàng nhận giải ngân vay tín chấp thành công (CPS): 2.1% x STGN",
+      "about": "MAX by VIB là ứng dụng chính thức từ Ngân hàng Quốc tế (VIB) giúp Khách hàng quản lý ưu đãi, mở thẻ, trả góp và vay tiền mặt 100% online – nhanh chóng, tiện lợi, bảo mật tuyệt đối. Tính năng nổi bật: ",
+      "rules": "- Không cấm SEM brandname - Quy đinh cho Publisher: TẠI ĐÂY.",
+      "link": "https://shorten.asia/knurWyeP"
     },
     {
       "name": "SHOPDUNK WEB",
@@ -77,6 +86,15 @@
       "link": "https://shorten.asia/q2k1GR37"
     },
     {
+      "name": "ZALO ADS LANDINGPAGE",
+      "merchant": "zaloads_lpd",
+      "category": "35 / 36",
+      "commission": "Đối với luồng CPR: Hoa hồng CPR theo tỉ lệ chuyển đổi từ Lead -&gt; nạp tiền thành công Chính sách giá (chưa VAT) 0 - 20% 7,000 20 - 40% 10,000 &gt; 40% 15,000 Đối với luồng CPA: Hoa hồng trên số tiền",
+      "about": "Đừng bỏ lỡ kênh marketing hiệu quả nhất để đưa sản phẩm/dịch vụ của bạn đến gần 76 triệu người dùng Zalo. Tiếp cận đích đến: Nhắm mục tiêu chính xác theo sở thích, hành vi. Tăng trưởng doanh thu: Biến",
+      "rules": "- Publisher không được chạy quảng cáo từ khoá thương hiệu trên Google, Cốc Cốc, danh sách từ khoá cấm chạy tại đây - Quy định cho Publisher: tại đây",
+      "link": "https://shorten.asia/zDUEhyRQ"
+    },
+    {
       "name": "VIB - SIÊU LỢI SUẤT",
       "merchant": "vib_sieuloisuat",
       "category": "MOBILE OFFER / Action nạp tiền,Mobile Banking",
@@ -86,13 +104,13 @@
       "link": "https://shorten.asia/aApjcfAd"
     },
     {
-      "name": "TIKTOK SHOP CPS",
-      "merchant": "tiktok_cps",
-      "category": "59 / 59",
-      "commission": "Lưu ý: Hoa hồng hiển thị trên hệ thống khi dán link hoặc tại trang product-feed đã bao gồm VAT, khi đối soát số thực tế sẽ là số trước thuế VAT Từ tháng 01/2026 , đã áp dụng mức hoa hồng chưa VAT Hoa ",
-      "about": "TikTok Shop là nền tảng thương mại điện tử tích hợp ngay trên ứng dụng TikTok, cho phép người bán giới thiệu và bán sản phẩm trực tiếp thông qua video ngắn, livestream và cưa hàng. Với lợi thế kết hợp",
-      "rules": "Chiến dịch cấm SEM Brand name Quy định cho Publisher: tại đây C ẬP NHẬT CHÍNH SÁCH NGHIÊM CẤM GIAN LẬN Update: 01/07/2026 Chính sách Chống Gian lận này nhằm đảm bảo một hệ sinh thái công bằng, minh bạ",
-      "link": "https://shorten.asia/PntSDe8w"
+      "name": "VPBank - tài khoản cá nhân",
+      "merchant": "vpbank_user",
+      "category": "35 / 36",
+      "commission": "Hoa hồng tháng 7 Hoa hồng 45k khi thực hiện đồng thời action Ngày 1: ekyc + nhập mã + psgd chuyển khoản khác CIF 10k Ngày 2: psgd chuyển khoản khác CIF 10k Hoa hồng 55k khi thực hiện đồng thời action ",
+      "about": "VPBank NEO là sản phẩm ngân hàng điện tử của VPBank giúp khách hàng giao dịch đơn giản, tiện lợi chỉ với một cú click “Đăng nhập Internet Banking” và một mật khẩu bảo mật an toàn. Hướng dẫn đăng ký tà",
+      "rules": "- Không cấm SEM brandname - Quy định cho Publisher: TẠI ĐÂY.",
+      "link": "https://shorten.asia/mDxpEuJ6"
     },
     {
       "name": "VPBank - kinh doanh nhỏ",
@@ -104,15 +122,6 @@
       "link": "https://shorten.asia/4tAerpmP"
     },
     {
-      "name": "ELMICH",
-      "merchant": "elmich_sapo",
-      "category": "59 / 21",
-      "commission": "- Hoa hồng chưa bao gồm VAT: 9% x Tổng giá trị đơn hàng tương ứng",
-      "about": "Năm 1995, Tổng công ty Elmich , được thành lập tại Ostrava Cộng hòa Séc với lĩnh vực chính là sản xuất và kinh doanh các mặt hàng gia dụng. Trải qua hành trình 25 năm hình thành và phát triển, ngày na",
-      "rules": "- Cấm SEM Brandname: elmich, elmich việt nam, elmich vn, elmich vietnam, shop elmich, hãng elmich, elmich shop, công ty elmich, gia dụng elmich - Quy định cho Publisher: tại đây",
-      "link": "https://shorten.asia/dxYsrqau"
-    },
-    {
       "name": "ACCESSTRADE Referral - Giới thiệu bạn mới đăng ký ACCESSTRADE",
       "merchant": "oneat_referral_firebase",
       "category": "29 / 29",
@@ -122,13 +131,22 @@
       "link": "https://shorten.asia/5hPH4xZU"
     },
     {
-      "name": "MB Bank - LINK GIỚI THIỆU",
-      "merchant": "mbbank_cpa_android",
-      "category": "35 / 36",
-      "commission": "HOA HỒNG CHIẾN DỊCH: 70K/CPR Nếu bạn có thể chạy số lượng lớn vui lòng liên hệ AM để có mức hoa hồng hấp dẫn hơn nhé! Lưu ý: Chiến dịch này yêu cầu user đăng nhập app tối thiểu 3 lần để tránh bị nghi ",
-      "about": "Ngân hàng Quân đội - viết tắt là MB, là ngân hàng thương mại cổ phần của Việt Nam, một doanh nghiệp trực thuộc Bộ Quốc phòng. Ngày 14/02/2020 MB ra mắt phiên bản App mới đi kèm vô vàn khuyến mãi dành ",
-      "rules": "- Chiến dịch không cấm SEM Brandname",
-      "link": "https://shorten.asia/WC72a1FJ"
+      "name": "Hoàng Hà Mobile",
+      "merchant": "hoanghamobile",
+      "category": "59 / 21",
+      "commission": "- 0.63% / giá trị đơn hàng (là giá trị đơn hàng thực tế được khách hàng thanh toán khi nhận hàng - không phải là giá trị đơn hàng trên Web) ( chưa bao gồm VAT ) Hoa hồng sản phẩm mới: STT Sản phẩm mới",
+      "about": "Được thành lập từ năm 1996, chúng tôi là một trong những nhà phân phối ĐTDĐ đầu tiên tại Hà Nội và kể từ năm 2000, chính thức trở thành nhà phân phối ĐTDĐ SamSung – Masterdealer duy nhất tại 194 đường",
+      "rules": "Cấm SEM brand name: Hoàng Hà, HH, H.Hà, Hoang Ha, hoanghamobile, hoangha, hoanghamobile.com",
+      "link": "https://shorten.asia/SbNBEumq"
+    },
+    {
+      "name": "Shopee Việt Nam Smartlink cho tất cả thiết bị",
+      "merchant": "shopee",
+      "category": "59 / 59",
+      "commission": "Hoa hồng khách hàng cũ: 1.8% áp dụng từ 1.5.2026 đến khi có thông báo mới Hoa hồng khách hàng mới: 24% áp dụng từ 1.7.2025 đến khi có thông báo mới Maxcom = 30K áp dụng từ 1.1.2025 đến khi có thông bá",
+      "about": "LỊCH CHƯƠNG TR ÌNH THÁNG 12 Shopee Birthday Sale Campaign Cyber Monday 1.12 Opening Sale 12.12 Birthday Sale 15.12 Mid-month 25.12 Payday VN Name 30.11 Cyber Monday 1.12 Sale Mở Màn 12.12 Siêu Sale Si",
+      "rules": "Quy định xử phạt Publisher: Tại đây . - K ể từ ngày 01/05/2026, trong trường hợp Publisher vi phạm quy định chiến dịch hoặc chính sách từ Shopee, hệ thống sẽ áp dụng hình thức xử lý: h ủy toàn bộ hoa",
+      "link": "https://shorten.asia/y9d9ce7c"
     }
   ]
 }

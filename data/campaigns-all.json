@@ -1,5 +1,29 @@
 [
  {
+  "id": "7141877191408878378",
+  "name": "Tuborg Shopee Loyalty",
+  "merchant": "tuborg_shopee_loyalty",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://shopee.vn/carlsberg_store"
+ },
+ {
+  "id": "7135487576904560924",
+  "name": "Gooby Shopee PUB",
+  "merchant": "gooby_shopee",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://shopee.vn/gooby_officialstore"
+ },
+ {
+  "id": "7135487576465562138",
+  "name": "Gooby Shopee Loyalty",
+  "merchant": "gooby_shopee_loyalty",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://shopee.vn/gooby_officialstore"
+ },
+ {
   "id": "7132450054647878399",
   "name": "AirWallex Web Affiliate CPA",
   "merchant": "airwallex_cpa",
