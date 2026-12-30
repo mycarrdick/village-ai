@@ -152,6 +152,14 @@
   "url": "https://vaytinchap.caiapp.online/"
  },
  {
+  "id": "7091276263471963449",
+  "name": "Chợ Tốt APP",
+  "merchant": "chotot_airbridge",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://abr.ge/@chotot/accesstradevn?ad_group={ad_group}&ad_group_id={ad_group_id}&campaign={campaign}&campaign_id={campaign_id}&click_id={clickid}&gaid_raw={gaid}&ifa_raw={idfa}&ip={ip}&sub_id={sub_id}&sub_id_1={sub_1}&sub_id_2={sub_2}&sub_id_3={sub_3}&term={term}&tracking_template_id=01m4ze2pb0ph7schhmqgszgh63&user_agent={siteno}&ad_type=click"
+ },
+ {
   "id": "7081705692918531304",
   "name": "VPBank Android",
   "merchant": "vpbank_android",
