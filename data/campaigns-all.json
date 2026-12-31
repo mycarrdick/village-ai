@@ -25,7 +25,7 @@
  },
  {
   "id": "7132450054647878399",
-  "name": "AirWallex Web Affiliate CPA",
+  "name": "Airwallex Web Affiliate CPA",
   "merchant": "airwallex_cpa",
   "approval": "unregistered",
   "status": 1,
@@ -1454,6 +1454,22 @@
   "approval": "unregistered",
   "status": 1,
   "url": "https://vera.com.vn/"
+ },
+ {
+  "id": "5751981382510607935",
+  "name": "Điện máy xanh",
+  "merchant": "dmx",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://www.dienmayxanh.com/flashsale"
+ },
+ {
+  "id": "5751976138501713517",
+  "name": "Thế giới di động",
+  "merchant": "tgdd",
+  "approval": "unregistered",
+  "status": 1,
+  "url": "https://www.thegioididong.com/flashsale"
  },
  {
   "id": "5572780493629372052",
