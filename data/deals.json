@@ -1,20 +1,17 @@
 {
-  "updated": "2026-12-31T07:32:31.146Z",
+  "updated": "2027-01-01T07:46:27.130Z",
   "stats": {
     "shopeepay_cpr": 0,
     "vnshop_prod": 0,
-    "ishinhan_ios": 0,
+    "shopeefood_taixe": 0,
     "shopdunk_web": "lỗi: HTTP 429",
-    "xanhsmbike": "lỗi: HTTP 429",
+    "xanhsmbike": 0,
     "zaloads_lpd": "lỗi: HTTP 429",
-    "vib_sieuloisuat": 0,
-    "tiktok_cps": "lỗi: HTTP 429",
-    "aeonmall_eshop": "lỗi: HTTP 429",
-    "vpbank_merchant": "lỗi: HTTP 429",
+    "bluestone_2024": "lỗi: HTTP 429",
     "elmich_sapo": 0,
-    "cellphones_cps": 0,
+    "oneat_referral_firebase": "lỗi: HTTP 429",
     "mediamart": "lỗi: HTTP 429",
-    "mbbank_cpa_android": "lỗi: HTTP 429",
+    "hoanghamobile": 0,
     "shopee": "lỗi: HTTP 429"
   },
   "deals": []

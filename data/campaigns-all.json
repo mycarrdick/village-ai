@@ -216,14 +216,6 @@
   "url": "https://vaytienmat.caiapp.online/?utm=at"
  },
  {
-  "id": "7065217053323038272",
-  "name": "BẢO TÍN MẠNH HẢI - TRANG SỨC",
-  "merchant": "btmh_trangsuc",
-  "approval": "unregistered",
-  "status": 1,
-  "url": "https://baotinmanhhai.vn/trang-suc?bo-suu-tap=bst-trang-suc-online"
- },
- {
   "id": "7049969070341711942",
   "name": "SPX Tuyển dụng",
   "merchant": "spx_tuyendung",
@@ -1096,22 +1088,6 @@
   "url": "https://transviet.com.vn/"
  },
  {
-  "id": "6502869082635662898",
-  "name": "VPBank - tài khoản cá nhân",
-  "merchant": "vpbank_user",
-  "approval": "successful",
-  "status": 1,
-  "url": "https://link.airflex.io"
- },
- {
-  "id": "6502861530915108130",
-  "name": "VPBank - kinh doanh nhỏ",
-  "merchant": "vpbank_merchant",
-  "approval": "successful",
-  "status": 1,
-  "url": "https://link.airflex.io"
- },
- {
   "id": "6497672338164436925",
   "name": "Shopee MCN",
   "merchant": "shopee_mcn",
@@ -1222,14 +1198,6 @@
   "approval": "successful",
   "status": 1,
   "url": "https://fptshop.com.vn/"
- },
- {
-  "id": "6318680441596031865",
-  "name": "VIETNAM AIRLINES",
-  "merchant": "vietnamairlines_web",
-  "approval": "unregistered",
-  "status": 1,
-  "url": "https://www.vietnamairlines.com/vn/vi/home"
  },
  {
   "id": "6302808355000289091",
